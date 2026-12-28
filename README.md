@@ -1,86 +1,55 @@
-<div align="center">
+<a href="https://www.sinhaaditya.tech">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" alt="Aditya: I build the backend, run it on AWS and test whether the numbers hold. CS and Data Analytics, IIT Patna." width="100%">
+  </picture>
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20Aditya&fontColor=ffffff&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Coding%20%C2%B7%20Markets%20%C2%B7%20Learning&descAlignY=58&descSize=18" width="100%" />
+I'm a Computer Science and Data Analytics student at IIT Patna. I work mostly on the backend: event pipelines, geospatial data, serverless AWS and LLM agents. I also do quant research on Indian markets.
 
-<a href="https://github.com/sinhaaditya5"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CF6&center=true&vCenter=true&width=520&lines=B.S.+CSDA+%40+IIT+Patna;Python+%7C+C%2B%2B+%7C+Data+%7C+Finance;Quant+%26+AI+enthusiast;Building+things+that+matter" alt="Typing SVG" /></a>
+**Open to backend and AI engineering internships.** [Portfolio](https://www.sinhaaditya.tech) · [LinkedIn](https://www.linkedin.com/in/sinhaaditya5/)
 
-<img src="https://komarev.com/ghpvc/?username=sinhaaditya5&label=Profile%20views&color=2c5364&style=flat" alt="profile views" />
+## Working on now
 
-</div>
+### [PARC-Delta Lab](https://www.sinhaaditya.tech/work/parc-delta-lab): steering fusion energy into fuel ions
+A research model of proton-boron fusion that asks whether the energy of fusion-born alpha particles can be steered into the fuel. It comes with PDX-1, a concept test stand that is simulated and modelled in CAD from one parameter file. In simulation, raising the magnetic field from 1 T to 3 T cuts alpha wall loss from 76% to 0.1%. This is a concept study, not a reactor.<br>
+`Python` `NumPy` `Monte Carlo` `build123d` `Blender`
 
----
+## Selected work
 
-### 👨‍💻 About Me
+### [INDRA](https://github.com/SabaSaiid/INDRA): verified disaster events from noisy reports
+Seven live feeds go in; one scored, explainable event per incident comes out. Each score carries a receipt showing every factor, and evidence that is missing is reported instead of guessed.<br>
+**My part:** the core platform, from ingestion and geo-clustering to event fusion and the real-time API. Team project, Smart India Hackathon 2026.<br>
+`FastAPI` `Kafka API` `PostGIS` `H3` `DBSCAN` `Redis`
 
-- 🎓 B.S. in **Computational & Data Science (CSDA)** at **IIT Patna**
-- 📍 Based in Patna, Bihar, India 🇮🇳
-- 📈 Interested in **quant, finance and data**
-- 🤖 Building AI-powered data and crisis-intelligence tools
-- 🌱 Currently focusing on Python, C++ and applied machine learning
-- 📫 Reach me at **imailaditya5@gmail.com** for collaborations
+### [AERIS](https://github.com/sinhaaditya5/AERIS): from satellite fire detections to a response plan
+Clusters fires, models where the smoke may travel, ranks the schools and hospitals in its path, and has an agent draft the response.<br>
+**My part:** all AWS infrastructure, the pipeline, API and monitoring. Team of four.<br>
+`Lambda` `Step Functions` `Bedrock` `Strands Agents` `SAM`
 
----
+### [Drip-Sense](https://github.com/sinhaaditya5/drip-o-sense): an IV drip monitor, from firmware to 3D ward view
+In a simulated ward of 10 beds over 72 hours, it missed 0 of 136 empty-bag alarms. No hardware has been built yet, and it is not a medical device. Built with Team Square; 1st prize, Hacksmith Got Builder Vol 1, IIT Patna. [Live demo](https://drip-o-sense.kraditya9241.workers.dev)<br>
+`ESP32` `C++` `MQTT` `TypeScript` `Three.js`
 
-### 🛠️ Tech Stack
+### [Salt Battery Lab](https://github.com/sinhaaditya5/salt-battery-lab): sodium battery research, from atoms to factory cost
+A research study in sixteen simulation stages, covering quantum chemistry, cell models, CAD and cost. The water-based design came out at about $350/kWh, far above lithium packs, and every number traces to a claims ledger.<br>
+`Python` `PyBaMM` `Quantum ESPRESSO` `KiCad`
 
-<div align="center">
+### [NIFTY 50 correlation clusters](https://github.com/sinhaaditya5/nifty50-correlation-clusters): do sector labels mean anything?
+Only partly. With the market factor removed, 12 "Financial Services" stocks split into five separate groups. Permutation-tested and bootstrapped.<br>
+`pandas` `SciPy` `scikit-learn` `Power BI`
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css,git,github,linux,vscode&perline=10" alt="languages and tools" />
+More projects, including market regimes, demand forecasting and LLM pruning, are on [my portfolio](https://www.sinhaaditya.tech/#work).
 
-**Data & ML**
+## Recently updated
+<!-- recent starts -->
+- [drip-o-sense](https://github.com/sinhaaditya5/drip-o-sense), 2026-12-28
+- [orkestr-platform](https://github.com/sinhaaditya5/orkestr-platform), 2026-12-27
+- [4BHK_3D_walkthrough](https://github.com/sinhaaditya5/4BHK_3D_walkthrough), 2026-12-07
+- [nifty50-correlation-clusters](https://github.com/sinhaaditya5/nifty50-correlation-clusters), 2026-12-04
+<!-- recent ends -->
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,numpy,pandas,jupyter&perline=10" alt="data and ml" />
-
-</div>
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**Data_scout**](https://github.com/sinhaaditya5/Data_scout) | AI-powered autonomous data analyst that runs real Python code to produce analytics for Indian business users | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-| [**sanjivani-ai**](https://github.com/sinhaaditya5/sanjivani-ai) | Multimodal crisis intelligence system combining social-media NLP, satellite imagery analysis and predictive modeling to simulate flood response and resource allocation | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-| [**Demand_IQ**](https://github.com/sinhaaditya5/Demand_IQ) | Demand forecasting and analytics | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-
-<img src="https://streak-stats.demolab.com?user=sinhaaditya5&theme=tokyonight&hide_border=true" alt="streak" />
-
-</div>
-
----
-
-### 🏆 Achievements
-
-<div align="center">
-
-![Pull Shark](https://img.shields.io/badge/🦈-Pull%20Shark%20x2-2c5364?style=for-the-badge)
-![Pair Extraordinaire](https://img.shields.io/badge/👥-Pair%20Extraordinaire-2c5364?style=for-the-badge)
-![YOLO](https://img.shields.io/badge/🙌-YOLO-2c5364?style=for-the-badge)
-![Quickdraw](https://img.shields.io/badge/⚡-Quickdraw-2c5364?style=for-the-badge)
-
-</div>
-
----
-
-### 🤝 Connect With Me
-
-<div align="center">
-
-<a href="mailto:imailaditya5@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-<a href="https://www.linkedin.com/in/sinhaaditya5/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/sin.haaditya/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-
-<br/><br/>
-
-*Thanks for stopping by, happy to connect and build something together.* ✨
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" />
-
-</div>
+## Tools I use
+**Backend:** Python, FastAPI, PostgreSQL/PostGIS, Redis, Kafka, Docker<br>
+**Cloud and AI:** AWS (Lambda, Step Functions, Bedrock, CloudFormation), PyTorch, scikit-learn, XGBoost<br>
+**Also:** C++, TypeScript, React
