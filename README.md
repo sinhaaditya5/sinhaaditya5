@@ -7,7 +7,10 @@
 
 I'm a Computer Science and Data Analytics student at IIT Patna. I work mostly on the backend: event pipelines, geospatial data, serverless AWS and LLM agents. I also do quant research on Indian markets.
 
-**Open to backend and AI engineering internships.** [Portfolio](https://www.sinhaaditya.tech) · [LinkedIn](https://www.linkedin.com/in/sinhaaditya5/)
+**Open to backend and AI engineering internships.**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-16181A?style=for-the-badge&logo=googlechrome&logoColor=B8F53D)](https://www.sinhaaditya.tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sinhaaditya5/)
 
 ## Working on now
 
@@ -43,13 +46,34 @@ More projects, including market regimes, demand forecasting and LLM pruning, are
 
 ## Recently updated
 <!-- recent starts -->
+- [AERIS](https://github.com/sinhaaditya5/AERIS), 2026-12-29
 - [drip-o-sense](https://github.com/sinhaaditya5/drip-o-sense), 2026-12-28
 - [orkestr-platform](https://github.com/sinhaaditya5/orkestr-platform), 2026-12-27
 - [4BHK_3D_walkthrough](https://github.com/sinhaaditya5/4BHK_3D_walkthrough), 2026-12-07
-- [nifty50-correlation-clusters](https://github.com/sinhaaditya5/nifty50-correlation-clusters), 2026-12-04
 <!-- recent ends -->
 
 ## Tools I use
-**Backend:** Python, FastAPI, PostgreSQL/PostGIS, Redis, Kafka, Docker<br>
-**Cloud and AI:** AWS (Lambda, Step Functions, Bedrock, CloudFormation), PyTorch, scikit-learn, XGBoost<br>
-**Also:** C++, TypeScript, React
+**Backend**<br>
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=for-the-badge&logo=docker&logoColor=white)
+
+**Cloud and AI**<br>
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-1A6FB3?style=for-the-badge)
+
+**Also**<br>
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+## GitHub activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=sinhaaditya5&hide_border=true&theme=dark&background=00000000&ring=B8F53D&fire=B8F53D&currStreakLabel=B8F53D">
+  <img src="https://streak-stats.demolab.com?user=sinhaaditya5&hide_border=true&background=00000000&ring=4D7C0F&fire=4D7C0F&currStreakLabel=4D7C0F" alt="GitHub contribution streak">
+</picture>
